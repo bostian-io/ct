@@ -1,0 +1,201 @@
+employee_id,name,department,office_location,salary,years_experience,satisfaction_score,survey_date,comments
+EMP0157,  Daniel Brown ,human resources,seattle,94435,11,8,03/27/2024,
+EMP0054,Kenji Wilson,Marketing,SEA,"$93,566",12,5,25-Nov-2024,-
+EMP0173,linda  thomas,Operations,new york,"$87,380",6,8,2024-09-07,Burnout is a real concern on my team.
+EMP0092,Anthony Okafor,MARKETING,NYC,"$94,140",7,6,2025-06-03,
+EMP0093,DMITRI HERNANDEZ  ,engineering,Chicago,"$141,608",8,0,12/06/24,"Training budget is great, please keep it."
+EMP0129,Betty  Thomas  ,Engineering ,SF,"$132,937",9,9,"February 19, 2024",Would like more remote work options.
+EMP0154,   William Novak  ,Ops,new york,79308,1,7,21-Apr-2024,
+EMP0136,Wei Thomas,sales,austin,"$77,964",12,,12/11/2024,Commute is long; would prefer hybrid.
+EMP0133,Karen Novak,Finance, New York ,,10,7,10-Aug-2024,Office space is too noisy.
+EMP0184,Linda Johnson  ,Eng,San Francisco ,138856,10,5,2024-05-11,Office space is too noisy.
+EMP0139,KAREN  CHEN,Mktg,Chicago ,85694,,9,09/06/2024,-
+EMP0121,Carlos Hernandez,marketing,seattle,81304,7,,19/02/2025,
+EMP0155,SUSAN RODRIGUEZ,HR,NEW YORK,68107,7,4,01/05/24,
+EMP0158,Ingrid Johnson,Ops,san francisco,65014,0,6,2024-05-23,"Great culture, colleagues are friendly."
+EMP0056,DANIEL PATEL,Marketing,Seattle,80325,6,4,02-Dec-2024,ok
+EMP0110,Fatima Thomas,finance,NYC,$104668,150,7,2024-12-07,
+EMP0043,David Patel,Marketing, san francisco,93193,5,7,02/25/2024,
+EMP0111,KAREN TAYLOR,HR,Seattle ,"$76,951",8,5,"May 16, 2025",
+EMP0079,kenji patel,SALES,san francisco,72578,1,6,05/20/2025,"Great culture, colleagues are friendly."
+EMP0162,David Kim,Fin, New York ,106273,5,9,02/25/2025,.
+EMP0090,Jennifer Smith,Mktg,Austin,"$78,191.00",3,5,2025-04-25,Great team but workload is too high.
+EMP0140,Nancy Martin,Operations,new york,81723,7,6,"March 20, 2025",
+EMP0186,PRIYA JACKSON,OPERATIONS,Seattle ,87109,10,,2024-01-20, 
+EMP0070,MARK HERNANDEZ,Engineering,NYC,143232,13,4,08-Aug-2024,"Too many meetings, hard to focus."
+EMP0075,Carlos  Brown  ,Sls,Seattle,,10,5,2025-03-28,Benefits are excellent.
+EMP0062,James Rodriguez,SALES, Austin,"$103,066.00",5,6,01/09/25,Promotion criteria are unclear.
+EMP0011,Jessica Ivanov,Engineering,New York,"-$125,540",9,7,2024-08-07,Commute is long; would prefer hybrid.
+EMP0067,David Smith,FINANCE,New York,121674,,9,2024-06-27,Great team but workload is too high.
+EMP0131,PRIYA DAVIS,marketing, Austin,"82,350",9,6,01/20/2025,Feel undervalued compared to peers.
+EMP0149,JOHN TANAKA,Fin,seattle,"$120,364",12,10,,"Happy with my manager, very supportive."
+EMP0022,Priya Davis,Human Resources,SF,"$86,887.00",12,10,20/04/2024,Would like more remote work options.
+EMP0127,Betty Moore,HR,Austin,$80902,3,5,12/22/2024,Feel undervalued compared to peers.
+EMP0019,THOMAS GARCIA,Eng,NEW YORK,103950,2,8,2024-05-13,
+EMP0024,daniel anderson,Fin,chicago,115469,10,,19-Dec-2024,
+EMP0033,Margaret Taylor,Mktg,chicago,"$72,892.00",8,8,13/08/2024,Onboarding process was confusing.
+EMP0057,  Mary Johnson  ,marketing,san francisco,79320,8,9,04/12/2024,"Happy with my manager, very supportive."
+EMP0086,Robert Anderson,Fin,AUSTIN,"$109,359.00",11,8,"June 18, 2024",
+EMP0055,MICHAEL OKAFOR ,hr,Austin,94726,17,6,2024/02/07,Office space is too noisy.
+EMP0081,   Daniel Lee,engineering,Seattle,115509,4,2,02/12/2024,Benefits are excellent.
+EMP0120,Linda Hernandez,FINANCE,austin,93296,0,6,2025-05-31,Benefits are excellent.
+EMP0044,Betty Taylor,Marketing,san francisco,93864,9,6,05/04/2025,Management communication could be better.
+EMP0014,susan johnson,MARKETING,Austin,89160,12,3,05/13/2025,"Happy with my manager, very supportive."
+EMP0045,Anthony Thomas ,Marketing,new york,"$91,361",11,7,2024-08-19,
+EMP0030,CARLOS ANDERSON,finance,Seattle ,76833,2,,29-Mar-2025,
+EMP0095,Anthony Hernandez,Mktg,NYC,$86670,11,8,02/13/2025,
+EMP0115,Elizabeth Martinez,Operations,CHI,$89120,6,2,08-Feb-2025,
+EMP0011,Jessica Ivanov,Engineering,New York,"-$125,540",9,7,2024-08-07,Commute is long; would prefer hybrid.
+EMP0123,Priya Jones,OPERATIONS,Chicago ,"$71,002",5,8,14/08/2024,Salary is not competitive with the market.
+EMP0064,dmitri anderson,human resources,New York,"$89,270.00",6,9,05/18/2024,"Training budget is great, please keep it."
+EMP0098,omar jones,Human Resources, New York ,"$82,088.00",6,,01/10/2025,Would like more remote work options.
+EMP0046,Omar Taylor,engineering,SF,"$117,306.00",1,9,06/09/2024,"Great culture, colleagues are friendly."
+EMP0020,Karen Lopez,Operations,SF,73853,9,5,2024-05-31,Would like more remote work options.
+EMP0176,Aisha Ivanov,Sls,new york,87987,11,7,,Would like more remote work options.
+EMP0164,Susan Taylor,OPERATIONS,chicago,,0,4,02/11/2025,Burnout is a real concern on my team.
+EMP0128,Elizabeth Rodriguez,Operations,Seattle,"$70,946.00",3,7,08/23/2024,"Training budget is great, please keep it."
+EMP0130,sarah johnson,marketing,San Francisco ,,9,8,2025-06-17,"Happy with my manager, very supportive."
+EMP0001,Robert  Smith  ,OPERATIONS,New York,"$90,803.00",12,7,2024-03-30,
+EMP0124,Lisa  Williams,finance,san francisco,99899,6,3,03/24/2024,Tools and equipment are outdated.
+EMP0187,William Brown,finance, san francisco,"$118,172.00",17,6,"April 28, 2025","Too many meetings, hard to focus."
+EMP0148,Kenji Ivanov,Sls,AUSTIN,,11,10,11/22/2024,Commute is long; would prefer hybrid.
+EMP0042,Barbara Miller,MARKETING,San Francisco,"$102,419.00",16,7,2024-05-02,
+EMP0009,Dmitri Singh,marketing,CHI,"$92,333",8,6,05/12/2025,
+EMP0135,Joseph Nguyen  ,engineering,AUSTIN,118237,,7,02/16/2024,
+EMP0183,Joseph Jones,HR,SEA,"77,450",8,3,2024-05-23,Would like more remote work options.
+EMP0002,MICHAEL LOPEZ,HR,Chicago ,"$93,272",,8,2024/12/10,Promotion criteria are unclear.
+EMP0003, Robert Chen  ,Human Resources,new york,66375,0,4,2024-07-15,
+EMP0066,JESSICA JONES ,hr,NYC,"$79,020.00",9,4,"January 22, 2024",Office space is too noisy.
+EMP0053,Sarah Tanaka,Fin,seattle,97666,8,10,02/28/2025,Tools and equipment are outdated.
+EMP0143,Steven Taylor,Eng,Chicago ,,3,2,11/30/2024,Onboarding process was confusing.
+EMP0027,William Chen,FINANCE,Seattle,"$90,108.00",5,5,29-Apr-2025,
+EMP0170,Jessica Taylor ,MARKETING,san francisco,84459,12,,"February 05, 2025",Would like more remote work options.
+EMP0189,DAVID HERNANDEZ,ENGINEERING,New York,140689,14,9,12/05/2024,-
+EMP0181,  Steven Thomas  ,HR,chicago,"$83,349.00",6,8,2024-04-21,Need more career growth opportunities.
+EMP0178,Jessica Thomas,engineering,chicago,136928,12,9,11/07/24,
+EMP0097,Betty Lopez,marketing,Seattle,92932,12,10,03/17/2024,
+EMP0175,Lisa  Garcia,Engineering ,Chicago,111254,,8,"January 03, 2025",Need more career growth opportunities.
+EMP0050,James Chen,Marketing,new york,,10,6,06/10/2025,
+EMP0094,Carlos Wilson,ENGINEERING,Chicago,"$138,300.00",12,10,2024-02-12,"Happy with my manager, very supportive."
+EMP0163,Lisa Thomas,Operations,Austin,"$84,291",7,7,02/16/2025,Onboarding process was confusing.
+EMP0012,Michael Davis,hr, Austin,93813,15,6,04/10/2024,Office space is too noisy.
+EMP0034,  David Okafor  ,Fin,SEA,"$106,892.00",6,7,01/28/2024,Burnout is a real concern on my team.
+EMP0021,WILLIAM IVANOV,Engineering,chicago,"$109,608",10,4,2024-06-07,-
+EMP0175,Lisa  Garcia,Engineering ,Chicago,111254,,5,24/06/2025,Need more career growth opportunities.
+EMP0166,joseph anderson,Engineering,chicago,125476,7,8,2024-06-18,"Happy with my manager, very supportive."
+EMP0165,Margaret Miller,MARKETING,new york,"100,375",15,-1,06/10/24,Great team but workload is too high.
+EMP0076,Barbara Jones,SALES,San Francisco,95646,10,5,02-May-2024,Burnout is a real concern on my team.
+EMP0161,  William Lee ,ENGINEERING,AUSTIN,"$126,257",10,15,2024/12/25,ok
+EMP0116,david brown,operations,Austin,"$82,193",5,10,10/04/2024,.
+EMP0058,sandra rodriguez,human resources,SEA,"$85,128",12,4,2024-05-26,Onboarding process was confusing.
+EMP0112,Sofia Taylor,Ops,new york,"$91,875.00",16,2,02/13/2025,
+EMP0063,SANDRA NOVAK,Engineering,san francisco,118978,1,8,2024-08-14,
+EMP0101,    aisha jones,Sales,san francisco,$102236,8,5,04/23/2025,
+EMP0031,Jessica Rodriguez,Operations,chicago,77769,9,5,2024-03-20,
+EMP0117,william anderson,Ops,San Francisco ,"$93,640",13,6,20-May-2024,Feel undervalued compared to peers.
+EMP0088,MICHAEL KIM,SALES,Chicago,"$89,536.00",,7,2025-01-15,
+EMP0016,Jessica Rodriguez,Human Resources,Seattle ,,6,6,24-Sep-2024,Office space is too noisy.
+EMP0082,Mark Singh,Human Resources,Seattle,69508,2,6,01/16/2025,ok
+EMP0051,Linda Smith,hr,austin,77959,8,2,2025-03-24,NA
+EMP0132,Steven Okafor,hr,Seattle,77655,9,,18-Sep-2024,Management communication could be better.
+EMP0060,  JOSEPH LEE,Operations,NYC,"$89,957.00",6,20,2024-10-20,
+EMP0048,  Margaret Nguyen ,Ops,AUSTIN,,0,6,05/20/2025,Would like more remote work options.
+EMP0036,LINDA SINGH,Sales,Austin,$90311,,3,06/20/2024,
+EMP0112,Sofia Taylor,Ops,new york,"$91,875.00",16,6,2024-08-21,
+EMP0185,Wei Anderson,Sales,CHI,106924,6,9,09/08/2024,
+EMP0047,KAREN LEE,OPERATIONS,San Francisco ,78637,2,4,25-May-2024,Need more career growth opportunities.
+EMP0007,Sandra Smith,ENGINEERING,NEW YORK,"$111,215.00",5,6,04/24/2024,Need more career growth opportunities.
+EMP0144,Jennifer Rodriguez,hr, New York ,72197,1,5,2024-09-09,
+EMP0005,Betty Silva,MARKETING,austin,91925,8,10,11/18/2024,Commute is long; would prefer hybrid.
+EMP0032,Mark Wilson,Sales, san francisco,95781,5,12,2025-04-22,Benefits are excellent.
+EMP0008,Dmitri Singh,Engineering ,CHI,143983,15,5,2024-07-22,Need more career growth opportunities.
+EMP0190,Sofia Brown,sales, New York ,"$103,454.00",9,3,2024/03/15,Promotion criteria are unclear.
+EMP0050,James Chen,Marketing,new york,,10,6,06/10/2025,
+EMP0177,Robert Wilson,OPERATIONS,CHI,86554,8,5,02/23/2024,Tools and equipment are outdated.
+EMP0119,karen martin,ENGINEERING,AUSTIN,122260,9,6,10/23/2024,N/A
+EMP0025,Nancy Lee,ENGINEERING,SEA,"$130,394",14,6,2024-07-20,Management communication could be better.
+EMP0137,MARK JONES  ,Fin, New York ,87708,0,10,02/19/2024,
+EMP0033,Margaret Taylor,Mktg,chicago,"$72,892.00",8,8,13/08/2024,Onboarding process was confusing.
+EMP0073,Nancy Lopez,Fin,Seattle,,19,7,07/03/2024,"Happy with my manager, very supportive."
+EMP0113,    Patricia Kim ,FINANCE,NEW YORK,113038,10,5,"July 27, 2024",Commute is long; would prefer hybrid.
+EMP0174,Sarah Nguyen,Marketing,SEA,"$72,190.00",7,,2024-09-22,Salary is not competitive with the market.
+EMP0109,BETTY LOPEZ,FINANCE,austin,95545,8,10,05/01/2024,Love the flexible hours.
+EMP0100,Daniel Chen,hr,SF,"$90,236",10,,2024-03-30,
+EMP0018,sarah martinez,operations,NYC,"$87,187",8,6,2024-04-28,none
+EMP0052,Elizabeth Taylor  ,hr, New York ,"$79,322",,10,2024-04-26,Love the flexible hours.
+EMP0065,Dmitri Silva,Mktg,NYC,,7,5,2025-01-06,"Training budget is great, please keep it."
+EMP0091,   Mary Patel,Eng,new york,"$142,736",9,6,2025-05-26,
+EMP0040,Fatima Miller,Sls,chicago,"$85,376",,5,10/09/2024,
+EMP0017,    Matthew Silva,Engineering ,New York,"$124,322",0,99,08/06/2024,Salary is not competitive with the market.
+EMP0041,lisa taylor,Human Resources,AUSTIN,"$80,944",9,7,2024-11-09,
+EMP0015,Jessica Wilson,finance, san francisco,"$114,332",14,,03/10/2024,
+EMP0152,sandra singh,sales,SEA,-$94777,10,4,08/14/2024,Promotion criteria are unclear.
+EMP0171,James Rodriguez,human resources,CHI,"$76,438",5,1,03/15/2024,Management communication could be better.
+EMP0105,William Thomas,OPERATIONS,chicago,73237,0,,15-Mar-2024,
+EMP0055,MICHAEL OKAFOR ,hr,Austin,94726,17,6,2024/02/07,Office space is too noisy.
+EMP0141,mary miller,Fin,Austin,117010,6,6,02/03/2024,Office space is too noisy.
+EMP0049,Mark Kim,Ops,Austin,91606,14,5,2024-04-17, 
+EMP0023,Betty Chen,Sales,New York,"80,007",5,6,2024-10-12,Tools and equipment are outdated.
+EMP0188,matthew martin,marketing,San Francisco ,"$104,820",17,9,2025-01-02,N/A
+EMP0153,Susan Moore,Mktg, Austin,88539,,8,2024-12-22,"Great culture, colleagues are friendly."
+EMP0083,Matthew Martinez,human resources,chicago,"$93,718",8,9,06/02/24,Salary is not competitive with the market.
+EMP0114,JOSEPH MARTINEZ,Ops,CHI,85278,11,6,09/09/2024,"Happy with my manager, very supportive."
+EMP0077,     Mark Martinez ,human resources,NEW YORK,79604,6,6,18/02/2025,
+EMP0035,JESSICA MILLER,operations,seattle,107068,20,11,2024-02-11,
+EMP0059,    Richard Wilson,human resources,CHI,,12,9,"April 12, 2025",
+EMP0179,Karen Brown,Eng,San Francisco ,$112831,1,,2024/12/09,Promotion criteria are unclear.
+EMP0126,Dmitri  Johnson  ,operations,San Francisco ,77782,5,6,18/12/2024,
+EMP0072,  susan jones,human resources,NEW YORK,$91467,9,6,"December 26, 2024",Tools and equipment are outdated.
+EMP0080,Sandra Thomas,OPERATIONS,Chicago,"$81,957",5,4,,"Happy with my manager, very supportive."
+EMP0078,Fatima Moore,OPERATIONS,chicago,93476,13,10,2024-03-19,Love the flexible hours.
+EMP0087,Sandra Singh,Sls,seattle,"$116,291.00",,7,"July 17, 2024","Great culture, colleagues are friendly."
+EMP0006,  Carlos Taylor  ,Mktg,SEA,$72417,4,8,"January 05, 2025",Salary is not competitive with the market.
+EMP0096,Michael  Williams,Eng,AUSTIN,-143446,11,8,03-Jul-2024,Office space is too noisy.
+EMP0069,Daniel Lee  ,Engineering ,AUSTIN,122867,,9,03/30/2025,Management communication could be better.
+EMP0172,Jennifer Moore,hr,AUSTIN,85757,,6,06/05/2024,"Happy with my manager, very supportive."
+EMP0013,William  Anderson  ,Eng,AUSTIN,$114607,12,9,"January 16, 2024",-
+EMP0061,    Lisa Moore,Marketing,San Francisco ,$96230,12,6,2024-05-15,
+EMP0085,Carlos Singh,Sales,CHI,"96,220",13,7,03/20/2024,Love the flexible hours.
+EMP0102,David Anderson,HR,austin,87155,13,5,2024-07-05,
+EMP0167,Priya Williams  ,sales,Seattle ,"$90,912.00",8,5,08-Mar-2025,
+EMP0103,sarah jones,Operations, san francisco,"$86,034",1,10,09/13/2024,Feel undervalued compared to peers.
+EMP0169,jessica jackson,ENGINEERING,Seattle,"-$116,265.00",7,3,10-Sep-2024,Management communication could be better.
+EMP0159,  KENJI SMITH  ,Fin,Seattle,"$90,768",5,3,2025-03-30,Management communication could be better.
+EMP0037,Omar Ivanov,HR,AUSTIN,"$85,065",11,3,05-Sep-2024,"Happy with my manager, very supportive."
+EMP0104,  KENJI JOHNSON,Finance,San Francisco ,"98,319",2,9,12/11/2024,
+EMP0021,WILLIAM IVANOV,Engineering,chicago,"$109,608",10,4,"November 05, 2025",-
+EMP0045,Anthony Thomas ,Marketing,new york,"$91,361",11,7,2024-08-19,
+EMP0010,  Steven Silva ,Sales,Seattle,"$90,945",7,3,2024-11-15,"Training budget is great, please keep it."
+EMP0122, sofia nguyen,engineering,Chicago ,"$111,403",3,8,30/09/2024,.
+EMP0156,Wei Moore,Sls,Chicago ,"$90,527",10,8,2024-09-25,
+EMP0147,Nancy Thomas,operations,AUSTIN,77153,5,8,02/09/25,Promotion criteria are unclear.
+EMP0125,mark thomas,ENGINEERING,San Francisco,114164,7,0,"February 26, 2024",Tools and equipment are outdated.
+EMP0168,Elizabeth Novak,sales,San Francisco,"90,297",0,8,2024-06-17,Benefits are excellent.
+EMP0099,Aisha Brown,Fin,chicago,99924,2,7,"July 09, 2024",Promotion criteria are unclear.
+EMP0068,Carlos Martin,Operations,AUSTIN,73551,8,6,2025/05/02,"Training budget is great, please keep it."
+EMP0106, Daniel Davis  ,Ops,chicago,$81347,4,6,14/01/2025,Love the flexible hours.
+EMP0089,Patricia Wilson ,Finance,SF,"$100,436.00",9,10,2024-12-23,ok
+EMP0138,Barbara Brown,hr,new york,"$97,550",12,7,2024-10-20,Burnout is a real concern on my team.
+EMP0074,LISA MARTINEZ,Engineering ,NEW YORK,122329,5,5,2025-03-05,Need more career growth opportunities.
+EMP0182,Matthew Wilson,OPERATIONS,seattle,98779,10,7,12/01/2024,"Too many meetings, hard to focus."
+EMP0145,Carlos Anderson  ,Engineering,CHI,120760,0,7,"March 17, 2025",Feel undervalued compared to peers.
+EMP0028,INGRID OKAFOR,operations,Chicago ,86176,9,8,2024-01-26,Commute is long; would prefer hybrid.
+EMP0026,barbara lee,Operations,CHI,68064,0,6,01/23/2025,
+EMP0150,Sofia Wilson,Ops, san francisco,83053,9,3,2024/03/16,Commute is long; would prefer hybrid.
+EMP0043,David Patel,Marketing, san francisco,93193,5,7,02/25/2024,
+EMP0146,  William Jones  ,Operations,SEA,100152,9,3,2025-06-17,Promotion criteria are unclear.
+EMP0038,Michael Anderson,Eng,seattle,118542,3,6,06-Mar-2025,
+EMP0039,Jennifer Rodriguez,Operations,Chicago ,"62,434",0,7,2024-10-01,"Too many meetings, hard to focus."
+EMP0107,Wei Smith,Mktg,seattle,80904,,10,2025-04-23,"Happy with my manager, very supportive."
+EMP0029,sandra johnson,Operations, New York ,88068,16,,08/12/2024,Tools and equipment are outdated.
+EMP0108,    Michael Anderson ,engineering,CHI,"$127,322",22,7,2025-04-26,Great team but workload is too high.
+EMP0109,BETTY LOPEZ,FINANCE,austin,95545,8,10,05/01/2024,Love the flexible hours.
+EMP0151,kenji patel,OPERATIONS,Seattle ,64111,0,8,2024-12-29,Would like more remote work options.
+EMP0160,MICHAEL NGUYEN,FINANCE,Chicago,89014,8,6,2025-03-27,Burnout is a real concern on my team.
+EMP0180,  Sandra Nguyen ,sales,chicago,107047,7,9,"June 16, 2025","Training budget is great, please keep it."
+EMP0004,sarah novak,MARKETING,New York,73085,1,6,2024-09-07,Promotion criteria are unclear.
+EMP0118,JOSEPH JACKSON,Marketing,chicago,83445,,7,"April 01, 2024",
+EMP0134,Anthony Thomas,OPERATIONS,SF,"$68,229",0,7,11/25/2024,
+EMP0071,David Jackson,MARKETING,San Francisco,76470,6,7,18/03/2025,"Training budget is great, please keep it."
+EMP0084,fatima williams,MARKETING,Seattle,74887,6,9,2024-05-10,
+EMP0142,David Ivanov,FINANCE,Austin,91584,4,4,2025-01-28,
