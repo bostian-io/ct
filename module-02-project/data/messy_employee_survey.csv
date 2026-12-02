@@ -1,201 +1,201 @@
 employee_id,name,department,office_location,salary,years_experience,satisfaction_score,survey_date,comments
-EMP0157,  Daniel Brown ,human resources,seattle,94435,11,8,03/27/2024,
-EMP0054,Kenji Wilson,Marketing,SEA,"$93,566",12,5,25-Nov-2024,-
-EMP0173,linda  thomas,Operations,new york,"$87,380",6,8,2024-09-07,Burnout is a real concern on my team.
-EMP0092,Anthony Okafor,MARKETING,NYC,"$94,140",7,6,2025-06-03,
-EMP0093,DMITRI HERNANDEZ  ,engineering,Chicago,"$141,608",8,0,12/06/24,"Training budget is great, please keep it."
-EMP0129,Betty  Thomas  ,Engineering ,SF,"$132,937",9,9,"February 19, 2024",Would like more remote work options.
-EMP0154,   William Novak  ,Ops,new york,79308,1,7,21-Apr-2024,
-EMP0136,Wei Thomas,sales,austin,"$77,964",12,,12/11/2024,Commute is long; would prefer hybrid.
-EMP0133,Karen Novak,Finance, New York ,,10,7,10-Aug-2024,Office space is too noisy.
-EMP0184,Linda Johnson  ,Eng,San Francisco ,138856,10,5,2024-05-11,Office space is too noisy.
-EMP0139,KAREN  CHEN,Mktg,Chicago ,85694,,9,09/06/2024,-
-EMP0121,Carlos Hernandez,marketing,seattle,81304,7,,19/02/2025,
-EMP0155,SUSAN RODRIGUEZ,HR,NEW YORK,68107,7,4,01/05/24,
-EMP0158,Ingrid Johnson,Ops,san francisco,65014,0,6,2024-05-23,"Great culture, colleagues are friendly."
-EMP0056,DANIEL PATEL,Marketing,Seattle,80325,6,4,02-Dec-2024,ok
-EMP0110,Fatima Thomas,finance,NYC,$104668,150,7,2024-12-07,
-EMP0043,David Patel,Marketing, san francisco,93193,5,7,02/25/2024,
-EMP0111,KAREN TAYLOR,HR,Seattle ,"$76,951",8,5,"May 16, 2025",
-EMP0079,kenji patel,SALES,san francisco,72578,1,6,05/20/2025,"Great culture, colleagues are friendly."
-EMP0162,David Kim,Fin, New York ,106273,5,9,02/25/2025,.
-EMP0090,Jennifer Smith,Mktg,Austin,"$78,191.00",3,5,2025-04-25,Great team but workload is too high.
-EMP0140,Nancy Martin,Operations,new york,81723,7,6,"March 20, 2025",
-EMP0186,PRIYA JACKSON,OPERATIONS,Seattle ,87109,10,,2024-01-20, 
-EMP0070,MARK HERNANDEZ,Engineering,NYC,143232,13,4,08-Aug-2024,"Too many meetings, hard to focus."
-EMP0075,Carlos  Brown  ,Sls,Seattle,,10,5,2025-03-28,Benefits are excellent.
-EMP0062,James Rodriguez,SALES, Austin,"$103,066.00",5,6,01/09/25,Promotion criteria are unclear.
-EMP0011,Jessica Ivanov,Engineering,New York,"-$125,540",9,7,2024-08-07,Commute is long; would prefer hybrid.
-EMP0067,David Smith,FINANCE,New York,121674,,9,2024-06-27,Great team but workload is too high.
-EMP0131,PRIYA DAVIS,marketing, Austin,"82,350",9,6,01/20/2025,Feel undervalued compared to peers.
-EMP0149,JOHN TANAKA,Fin,seattle,"$120,364",12,10,,"Happy with my manager, very supportive."
-EMP0022,Priya Davis,Human Resources,SF,"$86,887.00",12,10,20/04/2024,Would like more remote work options.
-EMP0127,Betty Moore,HR,Austin,$80902,3,5,12/22/2024,Feel undervalued compared to peers.
-EMP0019,THOMAS GARCIA,Eng,NEW YORK,103950,2,8,2024-05-13,
-EMP0024,daniel anderson,Fin,chicago,115469,10,,19-Dec-2024,
-EMP0033,Margaret Taylor,Mktg,chicago,"$72,892.00",8,8,13/08/2024,Onboarding process was confusing.
-EMP0057,  Mary Johnson  ,marketing,san francisco,79320,8,9,04/12/2024,"Happy with my manager, very supportive."
-EMP0086,Robert Anderson,Fin,AUSTIN,"$109,359.00",11,8,"June 18, 2024",
-EMP0055,MICHAEL OKAFOR ,hr,Austin,94726,17,6,2024/02/07,Office space is too noisy.
-EMP0081,   Daniel Lee,engineering,Seattle,115509,4,2,02/12/2024,Benefits are excellent.
-EMP0120,Linda Hernandez,FINANCE,austin,93296,0,6,2025-05-31,Benefits are excellent.
-EMP0044,Betty Taylor,Marketing,san francisco,93864,9,6,05/04/2025,Management communication could be better.
-EMP0014,susan johnson,MARKETING,Austin,89160,12,3,05/13/2025,"Happy with my manager, very supportive."
-EMP0045,Anthony Thomas ,Marketing,new york,"$91,361",11,7,2024-08-19,
-EMP0030,CARLOS ANDERSON,finance,Seattle ,76833,2,,29-Mar-2025,
-EMP0095,Anthony Hernandez,Mktg,NYC,$86670,11,8,02/13/2025,
-EMP0115,Elizabeth Martinez,Operations,CHI,$89120,6,2,08-Feb-2025,
-EMP0011,Jessica Ivanov,Engineering,New York,"-$125,540",9,7,2024-08-07,Commute is long; would prefer hybrid.
-EMP0123,Priya Jones,OPERATIONS,Chicago ,"$71,002",5,8,14/08/2024,Salary is not competitive with the market.
-EMP0064,dmitri anderson,human resources,New York,"$89,270.00",6,9,05/18/2024,"Training budget is great, please keep it."
-EMP0098,omar jones,Human Resources, New York ,"$82,088.00",6,,01/10/2025,Would like more remote work options.
-EMP0046,Omar Taylor,engineering,SF,"$117,306.00",1,9,06/09/2024,"Great culture, colleagues are friendly."
-EMP0020,Karen Lopez,Operations,SF,73853,9,5,2024-05-31,Would like more remote work options.
-EMP0176,Aisha Ivanov,Sls,new york,87987,11,7,,Would like more remote work options.
-EMP0164,Susan Taylor,OPERATIONS,chicago,,0,4,02/11/2025,Burnout is a real concern on my team.
-EMP0128,Elizabeth Rodriguez,Operations,Seattle,"$70,946.00",3,7,08/23/2024,"Training budget is great, please keep it."
-EMP0130,sarah johnson,marketing,San Francisco ,,9,8,2025-06-17,"Happy with my manager, very supportive."
-EMP0001,Robert  Smith  ,OPERATIONS,New York,"$90,803.00",12,7,2024-03-30,
-EMP0124,Lisa  Williams,finance,san francisco,99899,6,3,03/24/2024,Tools and equipment are outdated.
-EMP0187,William Brown,finance, san francisco,"$118,172.00",17,6,"April 28, 2025","Too many meetings, hard to focus."
-EMP0148,Kenji Ivanov,Sls,AUSTIN,,11,10,11/22/2024,Commute is long; would prefer hybrid.
-EMP0042,Barbara Miller,MARKETING,San Francisco,"$102,419.00",16,7,2024-05-02,
-EMP0009,Dmitri Singh,marketing,CHI,"$92,333",8,6,05/12/2025,
-EMP0135,Joseph Nguyen  ,engineering,AUSTIN,118237,,7,02/16/2024,
-EMP0183,Joseph Jones,HR,SEA,"77,450",8,3,2024-05-23,Would like more remote work options.
-EMP0002,MICHAEL LOPEZ,HR,Chicago ,"$93,272",,8,2024/12/10,Promotion criteria are unclear.
-EMP0003, Robert Chen  ,Human Resources,new york,66375,0,4,2024-07-15,
-EMP0066,JESSICA JONES ,hr,NYC,"$79,020.00",9,4,"January 22, 2024",Office space is too noisy.
-EMP0053,Sarah Tanaka,Fin,seattle,97666,8,10,02/28/2025,Tools and equipment are outdated.
-EMP0143,Steven Taylor,Eng,Chicago ,,3,2,11/30/2024,Onboarding process was confusing.
-EMP0027,William Chen,FINANCE,Seattle,"$90,108.00",5,5,29-Apr-2025,
-EMP0170,Jessica Taylor ,MARKETING,san francisco,84459,12,,"February 05, 2025",Would like more remote work options.
-EMP0189,DAVID HERNANDEZ,ENGINEERING,New York,140689,14,9,12/05/2024,-
-EMP0181,  Steven Thomas  ,HR,chicago,"$83,349.00",6,8,2024-04-21,Need more career growth opportunities.
-EMP0178,Jessica Thomas,engineering,chicago,136928,12,9,11/07/24,
-EMP0097,Betty Lopez,marketing,Seattle,92932,12,10,03/17/2024,
-EMP0175,Lisa  Garcia,Engineering ,Chicago,111254,,8,"January 03, 2025",Need more career growth opportunities.
-EMP0050,James Chen,Marketing,new york,,10,6,06/10/2025,
-EMP0094,Carlos Wilson,ENGINEERING,Chicago,"$138,300.00",12,10,2024-02-12,"Happy with my manager, very supportive."
-EMP0163,Lisa Thomas,Operations,Austin,"$84,291",7,7,02/16/2025,Onboarding process was confusing.
-EMP0012,Michael Davis,hr, Austin,93813,15,6,04/10/2024,Office space is too noisy.
-EMP0034,  David Okafor  ,Fin,SEA,"$106,892.00",6,7,01/28/2024,Burnout is a real concern on my team.
-EMP0021,WILLIAM IVANOV,Engineering,chicago,"$109,608",10,4,2024-06-07,-
-EMP0175,Lisa  Garcia,Engineering ,Chicago,111254,,5,24/06/2025,Need more career growth opportunities.
-EMP0166,joseph anderson,Engineering,chicago,125476,7,8,2024-06-18,"Happy with my manager, very supportive."
-EMP0165,Margaret Miller,MARKETING,new york,"100,375",15,-1,06/10/24,Great team but workload is too high.
-EMP0076,Barbara Jones,SALES,San Francisco,95646,10,5,02-May-2024,Burnout is a real concern on my team.
-EMP0161,  William Lee ,ENGINEERING,AUSTIN,"$126,257",10,15,2024/12/25,ok
-EMP0116,david brown,operations,Austin,"$82,193",5,10,10/04/2024,.
-EMP0058,sandra rodriguez,human resources,SEA,"$85,128",12,4,2024-05-26,Onboarding process was confusing.
-EMP0112,Sofia Taylor,Ops,new york,"$91,875.00",16,2,02/13/2025,
-EMP0063,SANDRA NOVAK,Engineering,san francisco,118978,1,8,2024-08-14,
-EMP0101,    aisha jones,Sales,san francisco,$102236,8,5,04/23/2025,
-EMP0031,Jessica Rodriguez,Operations,chicago,77769,9,5,2024-03-20,
-EMP0117,william anderson,Ops,San Francisco ,"$93,640",13,6,20-May-2024,Feel undervalued compared to peers.
-EMP0088,MICHAEL KIM,SALES,Chicago,"$89,536.00",,7,2025-01-15,
-EMP0016,Jessica Rodriguez,Human Resources,Seattle ,,6,6,24-Sep-2024,Office space is too noisy.
-EMP0082,Mark Singh,Human Resources,Seattle,69508,2,6,01/16/2025,ok
-EMP0051,Linda Smith,hr,austin,77959,8,2,2025-03-24,NA
-EMP0132,Steven Okafor,hr,Seattle,77655,9,,18-Sep-2024,Management communication could be better.
-EMP0060,  JOSEPH LEE,Operations,NYC,"$89,957.00",6,20,2024-10-20,
-EMP0048,  Margaret Nguyen ,Ops,AUSTIN,,0,6,05/20/2025,Would like more remote work options.
-EMP0036,LINDA SINGH,Sales,Austin,$90311,,3,06/20/2024,
-EMP0112,Sofia Taylor,Ops,new york,"$91,875.00",16,6,2024-08-21,
-EMP0185,Wei Anderson,Sales,CHI,106924,6,9,09/08/2024,
-EMP0047,KAREN LEE,OPERATIONS,San Francisco ,78637,2,4,25-May-2024,Need more career growth opportunities.
-EMP0007,Sandra Smith,ENGINEERING,NEW YORK,"$111,215.00",5,6,04/24/2024,Need more career growth opportunities.
-EMP0144,Jennifer Rodriguez,hr, New York ,72197,1,5,2024-09-09,
-EMP0005,Betty Silva,MARKETING,austin,91925,8,10,11/18/2024,Commute is long; would prefer hybrid.
-EMP0032,Mark Wilson,Sales, san francisco,95781,5,12,2025-04-22,Benefits are excellent.
-EMP0008,Dmitri Singh,Engineering ,CHI,143983,15,5,2024-07-22,Need more career growth opportunities.
-EMP0190,Sofia Brown,sales, New York ,"$103,454.00",9,3,2024/03/15,Promotion criteria are unclear.
-EMP0050,James Chen,Marketing,new york,,10,6,06/10/2025,
-EMP0177,Robert Wilson,OPERATIONS,CHI,86554,8,5,02/23/2024,Tools and equipment are outdated.
-EMP0119,karen martin,ENGINEERING,AUSTIN,122260,9,6,10/23/2024,N/A
-EMP0025,Nancy Lee,ENGINEERING,SEA,"$130,394",14,6,2024-07-20,Management communication could be better.
-EMP0137,MARK JONES  ,Fin, New York ,87708,0,10,02/19/2024,
-EMP0033,Margaret Taylor,Mktg,chicago,"$72,892.00",8,8,13/08/2024,Onboarding process was confusing.
-EMP0073,Nancy Lopez,Fin,Seattle,,19,7,07/03/2024,"Happy with my manager, very supportive."
-EMP0113,    Patricia Kim ,FINANCE,NEW YORK,113038,10,5,"July 27, 2024",Commute is long; would prefer hybrid.
-EMP0174,Sarah Nguyen,Marketing,SEA,"$72,190.00",7,,2024-09-22,Salary is not competitive with the market.
-EMP0109,BETTY LOPEZ,FINANCE,austin,95545,8,10,05/01/2024,Love the flexible hours.
-EMP0100,Daniel Chen,hr,SF,"$90,236",10,,2024-03-30,
-EMP0018,sarah martinez,operations,NYC,"$87,187",8,6,2024-04-28,none
-EMP0052,Elizabeth Taylor  ,hr, New York ,"$79,322",,10,2024-04-26,Love the flexible hours.
-EMP0065,Dmitri Silva,Mktg,NYC,,7,5,2025-01-06,"Training budget is great, please keep it."
-EMP0091,   Mary Patel,Eng,new york,"$142,736",9,6,2025-05-26,
-EMP0040,Fatima Miller,Sls,chicago,"$85,376",,5,10/09/2024,
-EMP0017,    Matthew Silva,Engineering ,New York,"$124,322",0,99,08/06/2024,Salary is not competitive with the market.
-EMP0041,lisa taylor,Human Resources,AUSTIN,"$80,944",9,7,2024-11-09,
-EMP0015,Jessica Wilson,finance, san francisco,"$114,332",14,,03/10/2024,
-EMP0152,sandra singh,sales,SEA,-$94777,10,4,08/14/2024,Promotion criteria are unclear.
-EMP0171,James Rodriguez,human resources,CHI,"$76,438",5,1,03/15/2024,Management communication could be better.
-EMP0105,William Thomas,OPERATIONS,chicago,73237,0,,15-Mar-2024,
-EMP0055,MICHAEL OKAFOR ,hr,Austin,94726,17,6,2024/02/07,Office space is too noisy.
-EMP0141,mary miller,Fin,Austin,117010,6,6,02/03/2024,Office space is too noisy.
-EMP0049,Mark Kim,Ops,Austin,91606,14,5,2024-04-17, 
-EMP0023,Betty Chen,Sales,New York,"80,007",5,6,2024-10-12,Tools and equipment are outdated.
-EMP0188,matthew martin,marketing,San Francisco ,"$104,820",17,9,2025-01-02,N/A
-EMP0153,Susan Moore,Mktg, Austin,88539,,8,2024-12-22,"Great culture, colleagues are friendly."
-EMP0083,Matthew Martinez,human resources,chicago,"$93,718",8,9,06/02/24,Salary is not competitive with the market.
-EMP0114,JOSEPH MARTINEZ,Ops,CHI,85278,11,6,09/09/2024,"Happy with my manager, very supportive."
-EMP0077,     Mark Martinez ,human resources,NEW YORK,79604,6,6,18/02/2025,
-EMP0035,JESSICA MILLER,operations,seattle,107068,20,11,2024-02-11,
-EMP0059,    Richard Wilson,human resources,CHI,,12,9,"April 12, 2025",
-EMP0179,Karen Brown,Eng,San Francisco ,$112831,1,,2024/12/09,Promotion criteria are unclear.
-EMP0126,Dmitri  Johnson  ,operations,San Francisco ,77782,5,6,18/12/2024,
-EMP0072,  susan jones,human resources,NEW YORK,$91467,9,6,"December 26, 2024",Tools and equipment are outdated.
-EMP0080,Sandra Thomas,OPERATIONS,Chicago,"$81,957",5,4,,"Happy with my manager, very supportive."
-EMP0078,Fatima Moore,OPERATIONS,chicago,93476,13,10,2024-03-19,Love the flexible hours.
-EMP0087,Sandra Singh,Sls,seattle,"$116,291.00",,7,"July 17, 2024","Great culture, colleagues are friendly."
-EMP0006,  Carlos Taylor  ,Mktg,SEA,$72417,4,8,"January 05, 2025",Salary is not competitive with the market.
-EMP0096,Michael  Williams,Eng,AUSTIN,-143446,11,8,03-Jul-2024,Office space is too noisy.
-EMP0069,Daniel Lee  ,Engineering ,AUSTIN,122867,,9,03/30/2025,Management communication could be better.
-EMP0172,Jennifer Moore,hr,AUSTIN,85757,,6,06/05/2024,"Happy with my manager, very supportive."
-EMP0013,William  Anderson  ,Eng,AUSTIN,$114607,12,9,"January 16, 2024",-
-EMP0061,    Lisa Moore,Marketing,San Francisco ,$96230,12,6,2024-05-15,
-EMP0085,Carlos Singh,Sales,CHI,"96,220",13,7,03/20/2024,Love the flexible hours.
-EMP0102,David Anderson,HR,austin,87155,13,5,2024-07-05,
-EMP0167,Priya Williams  ,sales,Seattle ,"$90,912.00",8,5,08-Mar-2025,
-EMP0103,sarah jones,Operations, san francisco,"$86,034",1,10,09/13/2024,Feel undervalued compared to peers.
-EMP0169,jessica jackson,ENGINEERING,Seattle,"-$116,265.00",7,3,10-Sep-2024,Management communication could be better.
-EMP0159,  KENJI SMITH  ,Fin,Seattle,"$90,768",5,3,2025-03-30,Management communication could be better.
-EMP0037,Omar Ivanov,HR,AUSTIN,"$85,065",11,3,05-Sep-2024,"Happy with my manager, very supportive."
-EMP0104,  KENJI JOHNSON,Finance,San Francisco ,"98,319",2,9,12/11/2024,
-EMP0021,WILLIAM IVANOV,Engineering,chicago,"$109,608",10,4,"November 05, 2025",-
-EMP0045,Anthony Thomas ,Marketing,new york,"$91,361",11,7,2024-08-19,
-EMP0010,  Steven Silva ,Sales,Seattle,"$90,945",7,3,2024-11-15,"Training budget is great, please keep it."
-EMP0122, sofia nguyen,engineering,Chicago ,"$111,403",3,8,30/09/2024,.
-EMP0156,Wei Moore,Sls,Chicago ,"$90,527",10,8,2024-09-25,
-EMP0147,Nancy Thomas,operations,AUSTIN,77153,5,8,02/09/25,Promotion criteria are unclear.
-EMP0125,mark thomas,ENGINEERING,San Francisco,114164,7,0,"February 26, 2024",Tools and equipment are outdated.
-EMP0168,Elizabeth Novak,sales,San Francisco,"90,297",0,8,2024-06-17,Benefits are excellent.
-EMP0099,Aisha Brown,Fin,chicago,99924,2,7,"July 09, 2024",Promotion criteria are unclear.
-EMP0068,Carlos Martin,Operations,AUSTIN,73551,8,6,2025/05/02,"Training budget is great, please keep it."
-EMP0106, Daniel Davis  ,Ops,chicago,$81347,4,6,14/01/2025,Love the flexible hours.
-EMP0089,Patricia Wilson ,Finance,SF,"$100,436.00",9,10,2024-12-23,ok
-EMP0138,Barbara Brown,hr,new york,"$97,550",12,7,2024-10-20,Burnout is a real concern on my team.
-EMP0074,LISA MARTINEZ,Engineering ,NEW YORK,122329,5,5,2025-03-05,Need more career growth opportunities.
-EMP0182,Matthew Wilson,OPERATIONS,seattle,98779,10,7,12/01/2024,"Too many meetings, hard to focus."
-EMP0145,Carlos Anderson  ,Engineering,CHI,120760,0,7,"March 17, 2025",Feel undervalued compared to peers.
-EMP0028,INGRID OKAFOR,operations,Chicago ,86176,9,8,2024-01-26,Commute is long; would prefer hybrid.
-EMP0026,barbara lee,Operations,CHI,68064,0,6,01/23/2025,
-EMP0150,Sofia Wilson,Ops, san francisco,83053,9,3,2024/03/16,Commute is long; would prefer hybrid.
-EMP0043,David Patel,Marketing, san francisco,93193,5,7,02/25/2024,
-EMP0146,  William Jones  ,Operations,SEA,100152,9,3,2025-06-17,Promotion criteria are unclear.
-EMP0038,Michael Anderson,Eng,seattle,118542,3,6,06-Mar-2025,
-EMP0039,Jennifer Rodriguez,Operations,Chicago ,"62,434",0,7,2024-10-01,"Too many meetings, hard to focus."
-EMP0107,Wei Smith,Mktg,seattle,80904,,10,2025-04-23,"Happy with my manager, very supportive."
-EMP0029,sandra johnson,Operations, New York ,88068,16,,08/12/2024,Tools and equipment are outdated.
-EMP0108,    Michael Anderson ,engineering,CHI,"$127,322",22,7,2025-04-26,Great team but workload is too high.
-EMP0109,BETTY LOPEZ,FINANCE,austin,95545,8,10,05/01/2024,Love the flexible hours.
-EMP0151,kenji patel,OPERATIONS,Seattle ,64111,0,8,2024-12-29,Would like more remote work options.
-EMP0160,MICHAEL NGUYEN,FINANCE,Chicago,89014,8,6,2025-03-27,Burnout is a real concern on my team.
-EMP0180,  Sandra Nguyen ,sales,chicago,107047,7,9,"June 16, 2025","Training budget is great, please keep it."
-EMP0004,sarah novak,MARKETING,New York,73085,1,6,2024-09-07,Promotion criteria are unclear.
-EMP0118,JOSEPH JACKSON,Marketing,chicago,83445,,7,"April 01, 2024",
-EMP0134,Anthony Thomas,OPERATIONS,SF,"$68,229",0,7,11/25/2024,
-EMP0071,David Jackson,MARKETING,San Francisco,76470,6,7,18/03/2025,"Training budget is great, please keep it."
-EMP0084,fatima williams,MARKETING,Seattle,74887,6,9,2024-05-10,
-EMP0142,David Ivanov,FINANCE,Austin,91584,4,4,2025-01-28,
+1,Iris Brown,Engineering,New york,54128.58,,9,07-09-2023,Looking forward to new projects.
+2,Henry Davis,Finance,Seattle,118304.64,21,15,2023-06-28,Looking forward to new projects.
+3,RACHEL JOHNSON,Eng,Seattle,102964.27,23,2,2023-11-08,
+4,Maya Jones,MARKETING,new york,83869.0,4,3,2023-03-15,Management could improve communication.
+5,Karen Smith,Finance,CHI,"$87,122.30",20,8,11/15/2024,Management could improve communication.
+6,  Rachel Jones,Mktg,Work From Home,83009.63,31,-1,03/21/2023,Looking forward to new projects.
+7,Charlie Miller,H.R.,REMOTE,146963.23,,9,11/11/2024,Management could improve communication.
+8,alice Thomas,MARKETING,SEA,125006.03,19,9,03/12/2023,Would appreciate more remote flexibility.
+9,Tina Garcia,Finance,NYC,137265.8,3,10,2023-02-24,
+10,Eve Anderson,finance,CHI,100405.75,34,4,22-07-2024,Happy with my role.
+11,Diana Brown,FINANCE,Seattle,106772.42,4,1,2023-02-02,Great work environment.
+12,Paul Brown,Mktg,austin,127385.04,6,6,15-07-2024,Great work environment.
+13,Maya Thomas,Engineering,new york,65116.96,11,4,26-08-2023,Great work environment.
+14,Charlie Brown,Fin, New York ,67443.47,,7,2024-08-10,Looking forward to new projects.
+15,Eve Brown,Finance,SEA,"$122,252.40",3,9,01/17/2023,
+16,charlie Anderson,Eng,Remote,143867.59,2,7,07-05-2024,Looking forward to new projects.
+17,Maya Williams,MARKETING,"Austin, TX",78198.61,,10,02/18/2023,Would appreciate more remote flexibility.
+18,Charlie Brown,marketing,"Austin, TX",132543.22,33,,11/04/2024,Management could improve communication.
+19,Eve Jones,engineering,REMOTE,66377.72,31,1,2023-11-14,Great work environment.
+20,  Iris Williams,SALES, Chicago,"$103,895.22",9,6,07/05/2023,Happy with my role.
+21,Grace Anderson,Engineering,ATX,126912.21,9,4,03/14/2023,Management could improve communication.
+22,Henry Jones,SALES,Seattle,,12,8,05/27/2024,Management could improve communication.
+23,karen Jones,MARKETING,seattle,112355.58,34,1,06-05-2023,
+24,Diana Taylor,SALES,NYC,90821.36,12,7,26-09-2023,Looking forward to new projects.
+25,NATE JOHNSON,MARKETING,ATX,"$114,655.69",32,7,2024-07-23,Would appreciate more remote flexibility.
+26,  Maya Anderson,marketing,SEA,104756.05,19,7,2024-08-15,Looking forward to new projects.
+27,Frank Anderson,FINANCE,Seattle,130934.46,14,3,2023-01-08,Looking forward to new projects.
+28,Nate Anderson,Eng,seattle,"$86,963.55",6,4,2023-12-17,Great work environment.
+6,olivia Williams,MARKETING, New York ,109328.49,35,3,08/09/2024,
+30,Paul Anderson,sales,Remote,119922.21,34,0,07/23/2023,Looking forward to new projects.
+31,Nate Garcia,Eng,Seattle,66717.61,1,10,2024-08-01,Management could improve communication.
+32,  Rachel Thomas,Human Resources,seattle,68039.27,,7,05-08-2023,Would appreciate more remote flexibility.
+33,Sam Anderson,H.R.,remote,-136019.39,20,6,2024-07-09,Management could improve communication.
+34,Alice Thomas,ENGINEERING,Seattle,113265.13,1,4,10/05/2023,Great work environment.
+35,Grace Davis,ENGINEERING,remote,108618.73,10,2,19-05-2023,
+36,Grace Johnson,Human Resources,Seattle,118205.27,7,10,2023-06-18,Looking forward to new projects.
+37,karen Smith,Eng,Remote,90519.96,29,7,17-12-2023,Management could improve communication.
+38,olivia Miller,FINANCE,seattle,134429.88,28,8,2024-06-01,
+39,  Grace Garcia,MARKETING,seattle,137433.6,0,4,2023-04-24,Would appreciate more remote flexibility.
+40,  Paul Davis,Marketing,seattle,68267.62,23,9,24-07-2024,Happy with my role.
+15,Jack Jones,Human Resources,ATX,57553.25,11,8,19-12-2024,Would appreciate more remote flexibility.
+42,Jack Brown,ENGINEERING,Chicago,"$119,341.94",,,05-12-2024,
+43,Alice Taylor,H.R., New York ,80774.12,30,2,03-08-2024,Looking forward to new projects.
+44,EVE TAYLOR,Engineering,chicago,57437.41,14,7,10-08-2024,
+45,Tina Smith,SALES,Remote,144496.97,5,3,2023-03-01,Would appreciate more remote flexibility.
+46,Jack Smith,FINANCE,SEA,"$135,258.71",16,10,04-07-2023,Management could improve communication.
+47,Eve Johnson,MARKETING,ATX,91111.11,25,9,03-08-2024,Great work environment.
+48,Tina Jones,Human Resources,Austin,149955.1,2,3,2024-09-21,
+49,nate Anderson,Marketing,Work From Home,81535.91,10,8,13-11-2024,Great work environment.
+50,Iris Garcia,Eng,Austin,114054.34,12,10,11/15/2024,Management could improve communication.
+51,jack Davis,Fin,Chicago,48031.29,10,1,02/08/2024,Would appreciate more remote flexibility.
+52,Paul Thomas,ENGINEERING, Chicago,132646.01,35,4,2023-02-09,Happy with my role.
+53,  Alice Jones,Fin,austin,91887.48,34,6,08-12-2023,Happy with my role.
+54,Karen Thomas,H.R., New York ,148783.47,9,1,2023-09-19,
+55,Quinn Davis,Human Resources, New York ,136447.96,,5,2024-10-23,Looking forward to new projects.
+56,Maya Garcia,sales,Remote,109833.24,18,2,25-02-2024,Looking forward to new projects.
+57,Frank Thomas,Engineering,Seattle,"$79,059.34",27,9,10/22/2024,Management could improve communication.
+58,Maya Taylor,Eng,remote,69379.79,0,8,11/18/2024,Great work environment.
+59,JACK ANDERSON,SALES,REMOTE,92967.76,30,15,10-10-2024,Management could improve communication.
+60,alice Taylor,HR,"Austin, TX",132448.08,14,6,07-11-2023,Management could improve communication.
+61,  Bob Jones,Marketing,New york,"$83,310.43",20,3,26-03-2023,
+62,quinn Jones,sales,Work From Home,146575.33,7,2,28-04-2023,Looking forward to new projects.
+63,  Leo Johnson,HR,REMOTE,101340.09,16,6,2023-11-08,Great work environment.
+64,Tina Brown,Fin,ATX,"$113,170.14",,,02/04/2024,
+65,Olivia Garcia,Mktg,SEA,-122938.25,6,10,02-05-2024,Happy with my role.
+66,Henry Garcia,hr,SEA,139678.1,,2,02/22/2024,Looking forward to new projects.
+67,Bob Garcia,finance,New york,66546.59,13,4,26-03-2024,Great work environment.
+68,  Rachel Jones,Marketing,Chicago,58839.34,20,,05-01-2024,Happy with my role.
+69,  Paul Davis,eng,New york,56450.67,2,9,08/21/2024,Great work environment.
+70,Nate Anderson,H.R.,Seattle,139423.01,8,10,20-07-2024,Management could improve communication.
+71,  Nate Johnson,Finance,remote,90157.34,29,2,11-07-2024,Management could improve communication.
+72,charlie Johnson,Marketing,seattle,55139.27,35,,2024-11-04,Happy with my role.
+73,Jack Taylor,HR,New york,-98278.32,6,9,2024-02-25,Would appreciate more remote flexibility.
+74,Tina Taylor,HR,REMOTE,48040.08,21,3,2023-10-22,Great work environment.
+75,Quinn Brown,Eng,NYC,61527.97,5,3,02-10-2023,Great work environment.
+76,Paul Taylor,hr,Seattle,"$124,269.03",18,10,2024-09-22,Great work environment.
+77,Bob Smith,Human Resources,remote,125236.89,31,3,18-07-2023,Management could improve communication.
+78,charlie Miller,Finance,"Austin, TX",46967.86,27,7,02/13/2024,
+79,OLIVIA THOMAS,Marketing,Work From Home,133670.86,33,11,04/11/2024,Great work environment.
+80,QUINN BROWN,ENGINEERING,REMOTE,121374.81,15,11,03/20/2023,Looking forward to new projects.
+20,  Paul Davis,eng, Chicago,116519.02,20,6,2023-08-03,Happy with my role.
+82,Sam Smith,Sales,ATX,,18,-1,19-08-2024,
+83,Sam Anderson,eng,seattle,97643.57,21,2,08-01-2023,Happy with my role.
+84,Quinn Taylor,hr,REMOTE,85678.74,3,6,04-06-2023,Looking forward to new projects.
+85,Tina Williams,SALES,austin,141258.38,25,2,13-09-2024,Looking forward to new projects.
+86,Charlie Anderson,MARKETING,Remote,-83072.76,31,3,02/10/2023,Would appreciate more remote flexibility.
+87,Bob Anderson,finance,Work From Home,-61196.54,10,1,22-06-2024,Management could improve communication.
+88,  Jack Thomas,Human Resources,remote,77494.13,12,10,2024-08-25,Looking forward to new projects.
+89,nate Williams,finance,REMOTE,50478.88,6,9,05/03/2023,Management could improve communication.
+90,NATE JOHNSON,finance, Chicago,137886.13,25,4,02/12/2024,Great work environment.
+91,Eve Williams,Eng,austin,124678.32,5,,18-03-2023,Looking forward to new projects.
+92,Jack Brown,HR,new york,89081.68,7,8,17-11-2023,Management could improve communication.
+93,Nate Smith,marketing,"Austin, TX",64667.96,23,-1,02-08-2024,Happy with my role.
+94,  Alice Garcia,sales,austin,121958.81,21,6,06-11-2024,Would appreciate more remote flexibility.
+95,  Eve Johnson,H.R.,Chicago,,2,5,2024-09-16,Great work environment.
+96,leo Smith,MARKETING,ATX,58069.88,28,7,16-03-2024,Would appreciate more remote flexibility.
+4,Charlie Thomas,Fin,austin,102274.81,18,10,2024-03-23,Happy with my role.
+98,Tina Miller,Engineering,Austin,115474.31,10,3,01/05/2024,Management could improve communication.
+99,Maya Taylor,Sales,"Austin, TX",144626.47,8,7,11/09/2024,
+100,Paul Wilson,eng,Chicago,72486.55,18,8,02/05/2023,Would appreciate more remote flexibility.
+101,Karen Anderson,HR,New york,101927.99,11,9,02/07/2023,Management could improve communication.
+102,Leo Wilson,H.R.,New york,58625.98,,8,27-07-2024,Great work environment.
+103,Olivia Davis,sales,new york,137185.82,11,3,09/28/2024,
+104,Jack Williams,finance,CHI,144485.73,5,9,2024-03-21,Looking forward to new projects.
+105,FRANK TAYLOR,engineering,remote,114166.95,2,1,21-01-2023,Management could improve communication.
+106,Nate Taylor,Mktg,REMOTE,112400.27,25,2,2023-03-15,Would appreciate more remote flexibility.
+107,Tina Williams,MARKETING,ATX,"$147,414.28",35,0,2024-02-09,Management could improve communication.
+108,jack Miller,Eng,new york,146082.01,20,3,2024-09-15,
+109,Charlie Miller,Human Resources,new york,,30,1,2023-07-05,Looking forward to new projects.
+110,Bob Miller,Human Resources,ATX,"$103,088.41",35,10,2023-03-04,Happy with my role.
+111,Leo Williams,SALES,Work From Home,,21,9,20-03-2024,Great work environment.
+112,FRANK MILLER,FINANCE,ATX,98268.07,19,1,06/22/2024,
+113,Alice Taylor,finance,Austin,-106269.94,24,4,10/23/2023,Management could improve communication.
+114,Nate Williams,Human Resources,"Austin, TX",97691.05,3,9,11-09-2023,Would appreciate more remote flexibility.
+115,FRANK DAVIS,hr,ATX,115966.2,16,4,2023-05-18,Management could improve communication.
+116,  Grace Thomas,sales,"Austin, TX",81624.33,17,10,2024-07-27,
+117,BOB JONES,Marketing,ATX,142021.01,13,9,2024-09-23,Great work environment.
+118,Henry Brown,finance,remote,50511.57,6,3,2023-09-06,Looking forward to new projects.
+119,Grace Jones,HR,Seattle,113491.37,2,3,2024-03-02,Looking forward to new projects.
+120,Bob Smith,Marketing,ATX,74878.97,31,3,05/07/2024,Happy with my role.
+121,  Frank Smith,hr,austin,63426.97,27,2,11/04/2024,
+6,Henry Smith,Human Resources,"Austin, TX",124144.45,0,6,01/22/2023,Would appreciate more remote flexibility.
+123,  Quinn Thomas,Marketing,SEA,141193.69,14,8,24-08-2023,Happy with my role.
+124,rachel Anderson,finance,SEA,124247.65,28,6,10/04/2023,
+125,Sam Wilson,FINANCE, Chicago,57205.2,5,8,05-08-2023,Happy with my role.
+126,Rachel Davis,FINANCE,New York,86574.61,4,,03-12-2024,
+127,Bob Jones,engineering,SEA,147724.99,24,7,22-02-2024,
+128,DIANA WILLIAMS,Mktg,austin,121425.1,,,22-08-2024,Would appreciate more remote flexibility.
+129,Henry Brown,finance,seattle,64790.45,2,7,04/07/2023,Great work environment.
+130,  Tina Anderson,Engineering,Seattle,122756.81,13,1,09/10/2023,
+131,  Sam Taylor,FINANCE,austin,"$76,685.27",14,5,19-09-2023,
+132,PAUL SMITH,H.R.,REMOTE,118112.38,11,8,10-04-2023,Great work environment.
+133,RACHEL MILLER,Human Resources, New York ,70500.14,28,2,2023-01-09,Looking forward to new projects.
+134,charlie Brown,finance, New York ,66933.35,0,4,2023-12-25,
+135,Maya Brown,FINANCE, Chicago,93956.3,23,8,26-02-2024,Would appreciate more remote flexibility.
+136,Leo Garcia,SALES,chicago,,26,4,13-04-2024,
+137,  Karen Jones,H.R.,Work From Home,93387.04,8,8,09/21/2023,Would appreciate more remote flexibility.
+138,Alice Miller,engineering,New York,,23,15,01-01-2024,Would appreciate more remote flexibility.
+139,Quinn Thomas,ENGINEERING,New York,97732.68,11,-1,07-04-2023,Would appreciate more remote flexibility.
+140,Maya Johnson,sales,"Austin, TX",104325.23,5,1,2023-07-13,Would appreciate more remote flexibility.
+141,Frank Johnson,Eng,NYC,104414.95,33,4,2023-12-19,Management could improve communication.
+5,Rachel Taylor,engineering,ATX,46644.1,25,5,08-10-2023,
+143,  Karen Miller,Human Resources,Remote,97583.25,,2,25-10-2024,
+144,Alice Anderson,H.R.,"Austin, TX",68954.53,11,7,10/10/2023,Looking forward to new projects.
+145,  Eve Miller,engineering,"Austin, TX","$78,251.21",,6,02/05/2024,Management could improve communication.
+146,Rachel Wilson,HR,Remote,"$82,161.00",20,1,07/13/2024,Looking forward to new projects.
+147,Sam Wilson,Fin,chicago,59578.21,4,5,05/16/2024,Happy with my role.
+148,Tina Taylor,Marketing,Seattle,76989.09,24,6,14-06-2024,
+7,KAREN TAYLOR,marketing,"Austin, TX",77989.24,18,8,2023-06-13,
+150,Diana Taylor,Human Resources,Austin,145065.48,28,2,11/16/2024,Looking forward to new projects.
+151,Eve Thomas,Mktg,Austin,92152.01,34,7,23-06-2023,Would appreciate more remote flexibility.
+152,Henry Anderson,engineering,New york,49651.15,25,6,02/01/2024,Management could improve communication.
+5,Rachel Taylor,finance,Work From Home,84282.55,32,1,2024-02-10,
+154,Eve Garcia,Eng,new york,99717.06,28,5,12/04/2023,
+155,Henry Wilson,engineering,CHI,103784.14,25,3,01-07-2024,Looking forward to new projects.
+156,Sam Miller,marketing,Seattle,74226.21,6,9,06/11/2023,Would appreciate more remote flexibility.
+157,Quinn Anderson,sales,SEA,"$86,217.12",29,5,2023-11-05,Great work environment.
+158,Frank Garcia,SALES, New York ,"$88,915.11",11,9,2023-09-06,Management could improve communication.
+159,Olivia Taylor,MARKETING,Austin,-95883.94,35,8,2024-11-16,Looking forward to new projects.
+160,Frank Johnson,Human Resources,seattle,48432.98,29,8,2023-10-04,Looking forward to new projects.
+161,Bob Thomas,Sales,Work From Home,55753.73,19,1,05/12/2024,Happy with my role.
+162,Grace Thomas,ENGINEERING, Chicago,"$62,428.07",13,10,09-09-2024,Would appreciate more remote flexibility.
+163,Jack Taylor,SALES,Austin,59236.84,3,3,05-04-2023,Happy with my role.
+164,Paul Williams,MARKETING,SEA,88493.63,5,5,2024-08-16,Would appreciate more remote flexibility.
+165,  Leo Johnson,Eng,Seattle,146653.5,20,6,2023-10-28,Looking forward to new projects.
+166,  Diana Anderson,Eng,New York,58044.9,0,7,05-12-2023,Happy with my role.
+7,Leo Jones,SALES,new york,50437.66,14,2,2023-01-07,Great work environment.
+168,Quinn Anderson,Finance,CHI,130796.45,8,4,02/24/2024,Great work environment.
+169,  Eve Miller,Sales,austin,52183.22,10,4,20-07-2023,Happy with my role.
+170,  Diana Williams,Mktg,NYC,146141.11,17,4,01-12-2024,
+171,Tina Wilson,Mktg,REMOTE,112847.83,15,2,21-08-2023,Great work environment.
+172,Karen Williams,eng,"Austin, TX",83368.31,4,,01/09/2023,Great work environment.
+173,Quinn Jones,eng,seattle,89475.4,34,5,03-05-2023,
+174,Karen Miller,Marketing,REMOTE,118360.97,3,7,20-08-2023,Great work environment.
+175,Alice Thomas,Marketing,new york,97123.36,16,3,12/04/2024,Happy with my role.
+176,Quinn Johnson,HR,"Austin, TX",92795.77,10,5,22-10-2023,Great work environment.
+177,Bob Smith,Fin,NYC,-85212.84,2,7,2023-06-08,
+178,Charlie Taylor,SALES,Austin,63831.16,25,15,05/11/2024,Would appreciate more remote flexibility.
+179,Grace Jones,ENGINEERING,austin,93712.3,12,9,2023-03-01,Great work environment.
+180,Alice Garcia,Fin,ATX,55914.65,31,3,02/02/2024,
+181,LEO DAVIS,Finance,SEA,"$55,035.59",4,1,11/05/2024,Management could improve communication.
+182,Karen Garcia,Sales,Seattle,"$144,073.24",6,3,2024-08-11,Great work environment.
+183,Olivia Jones,Sales,Chicago,61549.61,2,6,02/23/2023,
+184,Bob Anderson,Human Resources,Remote,144970.14,35,8,03/04/2023,Great work environment.
+185,Grace Miller,Marketing,CHI,"$141,330.00",12,8,2023-02-28,Great work environment.
+186,Frank Taylor,H.R., New York ,48095.64,13,5,08/05/2024,Looking forward to new projects.
+187,Jack Davis,Fin,Chicago,54210.76,33,9,26-07-2023,Happy with my role.
+188,Leo Taylor,Fin,seattle,63880.67,17,,12-09-2024,
+189,Henry Anderson,Marketing,new york,105447.67,11,10,2024-12-23,
+190,Sam Taylor,engineering,"Austin, TX",-101923.08,,,2023-01-17,Great work environment.
+191,  Eve Garcia,FINANCE,Chicago,47300.85,7,6,23-06-2023,Happy with my role.
+192,Jack Garcia,engineering,"Austin, TX",128143.47,11,9,22-04-2024,
+193,Jack Williams,HR,"Austin, TX",134329.48,11,10,11/19/2023,
+2,Charlie Brown,MARKETING,austin,111799.61,21,5,04/23/2023,Happy with my role.
+195,Bob Miller,Eng,new york,137877.96,34,8,03/15/2023,Looking forward to new projects.
+196,Alice Garcia,Engineering,Austin,80889.86,4,2,2024-10-20,Looking forward to new projects.
+197,Tina Miller,HR,CHI,-66582.8,34,5,04/04/2024,Happy with my role.
+198,Eve Smith,Fin,Seattle,75927.69,12,0,11/10/2023,Would appreciate more remote flexibility.
+199,Maya Davis,ENGINEERING,Austin,112395.97,24,8,2023-05-15,Management could improve communication.
+200,  Bob Williams,SALES,Remote,53999.27,14,7,2024-09-22,Would appreciate more remote flexibility.
