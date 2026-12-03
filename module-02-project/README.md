@@ -2,6 +2,9 @@
 Cleans, analyzes, and charts a messy employee survey CSV.
 Produces a CSV of clean data, charts, and a printed analysis summary.
 
+## Project Demonstration
+[Video Demonstration of the Data Pipeline project](https://cap.so/s/w22p8qgmg31r968)
+
 ## Setup
 1. Clone this repo
 2. Create virtual environment: `python3 -m venv venv`

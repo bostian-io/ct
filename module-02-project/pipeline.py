@@ -10,6 +10,7 @@ class DataPipeline:
 # ------------------------
 #     
     def __init__(self, filepath):
+        """Load the raw data from a CSV file."""
         self.filepath = filepath
         self.log = []
         self.df = pd.DataFrame()
@@ -23,6 +24,7 @@ class DataPipeline:
             print(f"Error: could not read {filepath}: {e}")
 
     def examine_data(self):
+        """Examine the DataFrame: shape, head, dtypes, describe, missing values."""
         print("Shape:", self.df.shape)
         print("\nHead:\n", self.df.head())
         print("\nDtypes:\n", self.df.dtypes)
@@ -30,10 +32,12 @@ class DataPipeline:
         print("\nMissing values:\n", self.df.isnull().sum())
 
     def examine_duplicates(self):
+        """Examine duplicate rows in the DataFrame."""
         print("\nDuplicate rows count:", self.df.duplicated().sum())
         print("\nDuplicate rows:\n", self.df[self.df.duplicated()])
 
     def clean(self):
+        """Run all cleaning steps. Returns self for chaining."""
         steps = [
             self._remove_duplicates,
             self._standardize_text_columns,
@@ -53,6 +57,7 @@ class DataPipeline:
         print("Data cleaning finished.")
 
     def print_summary(self):
+        """Print a summary of the cleaning process and the final shape of the DataFrame."""
         print("\nCLEANING SUMMARY")
         print("-" * 40)
         for line in self.log:
@@ -60,6 +65,7 @@ class DataPipeline:
         print(f"\nFinal shape: {self.df.shape}")
 
     def analyze(self):
+        """Perform analysis and return a summary dictionary."""
         df = self.df
         try:
             summary = {
@@ -75,6 +81,7 @@ class DataPipeline:
         return summary
 
     def visualize(self, results, path="charts.png"):
+        """Generate and save visualizations."""
         try:
             fig, axes = plt.subplots(1, 2, figsize=(15, 5))
             # Chart 1: bar, average salary by department
@@ -97,20 +104,24 @@ class DataPipeline:
         except Exception as e:
             print(f"Warning: visualization failed ({e}).")
             plt.close("all")
+
+    def export(self, output_path="output/cleaned_data.csv"):
+        """Export the cleaned data to a new CSV file."""
+        try:
+            self.df.to_csv(output_path, index=False)
+            print(f"\nExported cleaned data to {output_path}")
+        except Exception as e:
+            print(f"Warning: export failed ({e}).")
     
     def run(self):
+        """Execute the full pipeline: clean → analyze → visualize → export."""
         if self.df.empty:
             print("No data loaded. Pipeline stopped.")
             return {}
 
         self.clean()
+        self.export()
         self.print_summary()
-
-        try:
-            self.df.to_csv("clean_data.csv", index=False)
-            print("Saved clean_data.csv")
-        except Exception as e:
-            print(f"Could not save clean_data.csv: {e}")
 
         results = self.analyze()
         if results:
