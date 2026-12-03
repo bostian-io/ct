@@ -80,7 +80,7 @@ class DataPipeline:
             summary = {}
         return summary
 
-    def visualize(self, results, path="charts.png"):
+    def visualize(self, results, output_path="output/charts.png"):
         """Generate and save visualizations."""
         try:
             fig, axes = plt.subplots(1, 2, figsize=(15, 5))
@@ -98,9 +98,9 @@ class DataPipeline:
             axes[1].set_ylabel("Number of Employees")
 
             plt.tight_layout()
-            plt.savefig(path, dpi=150)
+            plt.savefig(output_path, dpi=150)
             plt.close()
-            print(f"\nSaved charts to {path}")
+            print(f"\nSaved charts to {output_path}")
         except Exception as e:
             print(f"Warning: visualization failed ({e}).")
             plt.close("all")
