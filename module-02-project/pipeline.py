@@ -1,4 +1,6 @@
 import pandas as pd
+import matplotlib.pyplot as plt
+from pprint import pprint
 
 class DataPipeline:
     """A reusable data processing pipeline."""
@@ -10,7 +12,15 @@ class DataPipeline:
     def __init__(self, filepath):
         self.filepath = filepath
         self.log = []
-        self.df = pd.read_csv(filepath)
+        self.df = pd.DataFrame()
+        try:
+            self.df = pd.read_csv(filepath)
+        except FileNotFoundError:
+            print(f"Error: file not found: {filepath}")
+        except pd.errors.EmptyDataError:
+            print(f"Error: {filepath} is empty.")
+        except Exception as e:
+            print(f"Error: could not read {filepath}: {e}")
 
     def examine_data(self):
         print("Shape:", self.df.shape)
@@ -19,35 +29,94 @@ class DataPipeline:
         print("\nDescribe:\n", self.df.describe())
         print("\nMissing values:\n", self.df.isnull().sum())
 
-    def tell_shape(self):
-        print("Shape:", self.df.shape)
-
-    def head(self, n=10):
-        print(self.df.head(n))
-
     def examine_duplicates(self):
         print("\nDuplicate rows count:", self.df.duplicated().sum())
         print("\nDuplicate rows:\n", self.df[self.df.duplicated()])
 
     def clean(self):
-        self._remove_duplicates()
-        self._standardize_text_columns()
-        self._normalize_department_names()
-        self._normalize_office_locations()
-        self._convert_salary_to_numeric()
-        self._convert_survey_date_to_datetime()
-        self._handle_missing_values()
-        self._handle_invalid_values()
-        # Add more cleaning steps here as needed
-        print("Data cleaned successfully.")
+        steps = [
+            self._remove_duplicates,
+            self._standardize_text_columns,
+            self._normalize_department_names,
+            self._normalize_office_locations,
+            self._convert_salary_to_numeric,
+            self._convert_survey_date_to_datetime,
+            self._handle_missing_values,
+            self._handle_invalid_values,
+        ]
+        for step in steps:
+            try:
+                step()
+            except Exception as e:
+                print(f"Warning: {step.__name__} failed ({e}). Continuing.")
+                self.log.append(f"{step.__name__} failed: {e}")
+        print("Data cleaning finished.")
 
     def print_summary(self):
         print("\nCLEANING SUMMARY")
         print("-" * 40)
         for line in self.log:
             print("•", line)
-        print(f"Final shape: {self.df.shape}")
+        print(f"\nFinal shape: {self.df.shape}")
 
+    def analyze(self):
+        df = self.df
+        try:
+            summary = {
+                "average_salary_by_department": df.groupby("department")["salary"].mean().round(2).to_dict(),
+                "average_satisfaction_by_department": df.groupby("department")["satisfaction_score"].mean().round(2).to_dict(),
+                "headcount_by_office_location": df.groupby("office_location")["employee_id"].count().to_dict(),
+                "correlation_experience_salary": df["years_experience"].corr(df["salary"]).round(3),
+                "correlation_experience_satisfaction": df["years_experience"].corr(df["satisfaction_score"]).round(3),
+            }
+        except Exception as e:
+            print(f"Warning: analysis failed ({e}). Returning empty summary.")
+            summary = {}
+        return summary
+
+    def visualize(self, results, path="charts.png"):
+        try:
+            fig, axes = plt.subplots(1, 2, figsize=(15, 5))
+            # Chart 1: bar, average salary by department
+            avg_salary = pd.Series(results["average_salary_by_department"]).sort_values()
+            axes[0].bar(avg_salary.index, avg_salary.values, color="steelblue", edgecolor="black")
+            axes[0].set_title("Average Salary by Department")
+            axes[0].set_xlabel("Department")
+            axes[0].set_ylabel("Average Salary ($)")
+
+            # Chart 2: histogram, salary distribution
+            axes[1].hist(self.df["salary"].dropna(), bins=15, color="steelblue", edgecolor="black")
+            axes[1].set_title("Salary Distribution")
+            axes[1].set_xlabel("Salary ($)")
+            axes[1].set_ylabel("Number of Employees")
+
+            plt.tight_layout()
+            plt.savefig(path, dpi=150)
+            plt.close()
+            print(f"\nSaved charts to {path}")
+        except Exception as e:
+            print(f"Warning: visualization failed ({e}).")
+            plt.close("all")
+    
+    def run(self):
+        if self.df.empty:
+            print("No data loaded. Pipeline stopped.")
+            return {}
+
+        self.clean()
+        self.print_summary()
+
+        try:
+            self.df.to_csv("clean_data.csv", index=False)
+            print("Saved clean_data.csv")
+        except Exception as e:
+            print(f"Could not save clean_data.csv: {e}")
+
+        results = self.analyze()
+        if results:
+            self.visualize(results)
+        return results
+    
 # ------------------------------  
 # --- private helper methods ---
 # ------------------------------ 
@@ -67,11 +136,11 @@ class DataPipeline:
 
     def _normalize_department_names(self):
         mappings = {
-            r"^m.*g$": "Management",
+            r"(?i)^m.*g$": "Marketing",
             r"(?i)\b(?:h\.?r\.?(?!\w)|human\s*res\w*)": "Human Resources",
             r"(?i)\bfin(?:ance)?\b": "Finance",
-            r"^e.*g$": "Engineering",
-            r"^s.*s$": "Sales",
+            r"(?i)^e.*g$": "Engineering",
+            r"(?i)^s.*s$": "Sales",
         }
         for pattern, replacement in mappings.items():
             self.df["department"] = self.df["department"].str.replace(pattern, replacement, regex=True)
@@ -134,16 +203,3 @@ class DataPipeline:
         invalid_experience_count = ((self.df["years_experience"] < 0) | (self.df["years_experience"] > 50)).sum()  # count how many experience values are less than 0 or greater than 50
         self.df["years_experience"] = self.df["years_experience"].where(self.df["years_experience"].between(0, 50))  # keep only experience values between 0 and 50, set others to NaN
         self.log.append(f"Removed {invalid_experience_count} rows with invalid experience values and set them to NaN.")
-
-"""
-## [x] 2. Cleaning Steps (All required)
-    [x] Remove duplicate rows (based on employee_id)
-    [x] Standardize text columns (strip whitespace, consistent casing)
-    [x] Normalize department names (map variations to standard names)
-    [x] Normalize office locations (map variations to standard names)
-    [x] Convert salary to numeric (remove “$” and commas, handle non-numeric)
-    [x] Convert survey_date to datetime (handle multiple formats)
-    [x] Handle missing values (document your strategy for each column)
-    [x] Remove or fix invalid values (negative salaries, experience > 50, satisfaction  outside 1–10)
-    [x] Print a cleaning summary: “Removed X duplicates, fixed Y missing values, ...”
-"""

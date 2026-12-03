@@ -1,9 +1,8 @@
 from pipeline import DataPipeline
 
 pipeline = DataPipeline("data/messy_employee_survey.csv")
+results = pipeline.run()
 
-pipeline.tell_shape()
-pipeline.clean()
-pipeline.print_summary()
-pipeline.head(50)
-pipeline.print_summary()
+print("\n=== Analysis Results ===")
+for key, value in results.items():
+    print(f"{key}: {value}")
