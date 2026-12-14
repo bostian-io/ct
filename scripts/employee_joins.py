@@ -53,6 +53,10 @@ conn.executescript("""
 conn.commit()
 print("Database setup complete.")
 
+# ======================
+# == database queries ==
+# ======================
+
 cursor.execute("""
     SELECT e.name, e.role, d.name AS department
     FROM employees e
