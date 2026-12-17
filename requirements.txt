@@ -1,0 +1,5 @@
+marimo==0.17.6
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+SQLAlchemy==2.0.59

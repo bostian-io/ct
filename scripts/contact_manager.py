@@ -1,7 +1,5 @@
-from sqlalchemy import create_engine, String
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, Session
-from typing import Optional
-from datetime import datetime
+from sqlalchemy import String, create_engine
+from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column
 
 engine = create_engine("sqlite:///contacts.db", echo=False)
 
@@ -16,7 +14,7 @@ class Contact(Base):
     first_name: Mapped[str] = mapped_column(String(50), nullable=False)
     last_name: Mapped[str] = mapped_column(String(50), nullable=False)
     email: Mapped[str] = mapped_column(String(254), unique=True, nullable=False)
-    phone: Mapped[Optional[str]] = mapped_column(String(20))
+    phone: Mapped[str | None] = mapped_column(String(20))
     favorite: Mapped[bool] = mapped_column(default=False)
 
     def __repr__(self) -> str:
@@ -76,7 +74,7 @@ def delete_contact(email):
         contact = session.query(Contact).filter_by(email=email).first()
         if contact is None:
             print(f"Contact at email '{email}' not found.")
-            return None
+            return
         
         name = f"{contact.first_name} {contact.last_name}"  # capture full name before deleting
         session.delete(contact)
@@ -94,14 +92,17 @@ add_contact("Zoe", "Bennett", "zoe.bennett@example.com", "555-0103")
 print("\n===== All Contacts =====")
 for contact in list_contacts():
     print(contact)
- 
+
 print("\n===== Find Contact =====")
 found = find_contact("ava.chen@example.com")
 print(found)
 
 print("\n===== Update Phone =====")
 updated = update_phone("liam.patel@example.com", "555-9999")
-print(f"Updated {updated.first_name} {updated.last_name}'s phone number to {updated.phone}.")
+if updated is not None:
+    print(f"Updated {updated.first_name} {updated.last_name}'s phone number to {updated.phone}.")
+else:
+    print("Couldn't find a contact with that email address.")
 
 print("\n===== Toggle Favorites =====")
 print(toggle_favorite("ava.chen@example.com"))       # False -> True
