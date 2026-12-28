@@ -6,7 +6,7 @@ response = requests.get("https://jsonplaceholder.typicode.com/users")
 
 users = response.json()
 print("\n=== users ===")
-print(f"Status Code: {response.status_code}")  # 200 = success
+print(f"Status Code: {response.status_code}\n")  # 200 = success
 for user in users:
     print(f"User: {user['name']}, e-mail: {user['email']}")
 
@@ -16,7 +16,7 @@ response = requests.get("https://jsonplaceholder.typicode.com/posts", params={"u
 
 posts = response.json()
 print("\n=== posts by user ID ===")
-print(f"Status Code: {response.status_code}")  # 200 = success
+print(f"Status Code: {response.status_code}\n")  # 200 = success
 print(f"User {user_id} has {len(posts)} posts: ")
 for post in posts[:30]:
     print(f"post id:[{post['id']}] post title:{post['title'][:50]}...")
@@ -26,7 +26,7 @@ response = requests.get("https://jsonplaceholder.typicode.com/posts/1/comments")
 
 comments = response.json()
 print("\n=== comments by post ===")
-print(f"Status Code: {response.status_code}")  # 200 = success
+print(f"Status Code: {response.status_code}\n")  # 200 = success
 for comment in comments:
     print(f"comment id: {comment['id']}, comment: {comment['body']}\n")
 
@@ -44,7 +44,7 @@ response = requests.post(
 )
 
 print("=== post ===")
-print(f"Create Status: {response.status_code}")  # 201 = Created
+print(f"Create Status: {response.status_code}\n")  # 201 = Created
 created = response.json()
 print(f"Created post with id: {created['id']}")
 print(f"Title: {created['title']}")
